@@ -11,7 +11,7 @@
   <a href="mailto:anggorojatipratikto002@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D44638?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://www.instagram.com/anggorojati18">
+  <a href="https://www.instagram.com/uwohghhh.bu.boss.kisaki">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
   </a>
 </p>
