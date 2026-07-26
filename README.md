@@ -1,116 +1,152 @@
-<h1 align="center">Hi 👋, I'm Anggoro Jati Pratikto</h1>
-<h3 align="center">IT Student • Network & Server Enthusiast • Backend Learner</h3>
+<div align="center">
+
+# Anggoro Database
+
+<img src="https://readme-typing-svg.demolab.com?font=MS+Gothic&weight=500&size=22&duration=2500&pause=900&color=4D8BFF&center=true&vCenter=true&width=700&lines=IT+Student;Network+%26+Server+Enthusiast;Backend+Developer;Linux+Enjoyer;Homelab+Administrator" />
+
+```
+=========================================================
+          Welcome to Anggoro Database Beta
+=========================================================
+```
+
+*"If it runs on Linux, I'll probably self-host it."*
 
 ---
 
-## 🌐 Socials
-<p>
-  <a href="https://linkedin.com/in/anggoro-jati-pratikto-2285a232a">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:anggorojatipratikto002@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D44638?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-  <a href="https://www.instagram.com/uwohghhh.bu.boss.kisaki">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
+🟢 **STATUS : ONLINE**
+
+Hostname :: homelab
+
+Serving **Public Repositories**
+
+Running **Profile README Beta 0.2**
+
+![](https://komarev.com/ghpvc/?username=anggoroo02&style=flat-square)
+
+
+========================================================
+
+<div align="center">
+    <img src="https://rule34.xxx/counter/1.gif" style="border: 0" alt="1">
+    <img src="https://rule34.xxx/counter/7.gif" style="border: 0" alt="7">
+    <img src="https://rule34.xxx/counter/7.gif" style="border: 0" alt="7">
+    <img src="https://rule34.xxx/counter/0.gif" style="border: 0" alt="0">
+    <img src="https://rule34.xxx/counter/1.gif" style="border: 0" alt="1">
+    <img src="https://rule34.xxx/counter/3.gif" style="border: 0" alt="3">
+</div>
+
+========================================================
+
+# About
+
+```txt
+Name::Anggoro Jati
+Country::Indonesia
+Status::IT Student
+Interest::Networking
+Learning::Backend & Linux Server
+```
+
+---
+
+<a id="skills"></a>
+
+# Skills
+
+### Networking
+
+![](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx)
+![](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache)
+![](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare)
+![](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb)
+
+### Backend
+
+![](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php)
+![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
+![](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask)
+![](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
+
+---
+
+<a id="server"></a>
+
+# Homelab
+
+```txt
+OS::Ubuntu Server
+Reverse Proxy::Nginx
+Database::MariaDB
+DDNS::No-IP
+Tunnel::Cloudflare
+Web Server::Apache2
+```
+
+---
+
+# GitHub Statistics
+
+<p align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=anggoroo02&theme=tokyonight&show_icons=true"/>
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=anggoroo02&theme=tokyonight"/>
+
+</p>
+
+<p align="center">
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anggoroo02&layout=compact&theme=tokyonight"/>
+
 </p>
 
 ---
 
-## 👨‍💻 About Me
+# Activity
 
-Saya mahasiswa **Institut Teknologi Tangerang Selatan** dan lulusan **SMK Al Amanah Tangerang Selatan** (RPL).  
-Fokus saya adalah pada **jaringan komputer** dan **server administration**, termasuk:
-
-- Manajemen IP, Gateway, Netmask, Prefix  
-- Routing  
-- DNS & DDNS  
-- Reverse Proxy  
-- Web Server & Database Server  
-
-Saya juga memiliki **home server pribadi** yang digunakan untuk:
-- 🌐 DDNS (No-IP)  
-- 🔄 Reverse Proxy (Nginx)  
-- 🌍 Web Server (Apache2)  
-- 🗄️ Database (MariaDB)  
-- ☁️ Eksperimen layanan Cloudflare  
-
-Selain itu, saya memiliki *sedikit pengalaman* dalam **backend web development** dengan PHP & MySQL.
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=anggoroo02&theme=tokyo-night"/>
 
 ---
 
-## 🎓 Education
+<a id="projects"></a>
 
-### 🎓 Institut Teknologi Tangerang Selatan  
-2024 – 2028  
-Program Studi Teknologi Informasi  
+# Featured Projects
 
-### 🎓 SMK Al Amanah Tangerang Selatan — Rekayasa Perangkat Lunak (RPL)  
-2021 – 2024  
-
----
-
-## 💼 Experience
-
-### **CENTURY 21 Indonesia — Data Entry Machine Operator (PKL)**
-Feb 2023 – May 2023  
-South Jakarta — On-site  
-
-**Responsibilities:**
-- Data entry & online data entry  
-- Validasi dan manajemen data  
-- Membantu pengembangan website internal  
-- Dukungan administratif berbasis data  
-
-> *Catatan:* Pengalaman PKL, bukan minat utama saya.
+- Product Catalog Explorer
+- Home Server
+- Networking Lab
+- Flask Backend
+- Linux Administration
 
 ---
 
-## 🛠️ Skills & Tools
+<a id="contact"></a>
 
-### 📡 Network & Server (Main Interest)
-<p>
-  <img src="https://img.shields.io/badge/Networking-0A66C2?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/IP%20Addressing-333333?style=for-the-badge&logo=internet-computer&logoColor=white" />
-  <img src="https://img.shields.io/badge/Routing-0052CC?style=for-the-badge&logo=router&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white" />
-  <img src="https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white" />
-  <img src="https://img.shields.io/badge/MariaDB-1F305F?style=for-the-badge&logo=mariadb&logoColor=white" />
-</p>
+# Contact
 
-### 🌍 Backend & Web Development (Secondary Skill)
-<p>
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white" />
-</p>
+📷 [Instagram](instagram.com/uwohghhh.bu.boss.kisaki)
 
-### 🔧 Other
-<p>
-  <img src="https://img.shields.io/badge/Data%20Entry-2E8B57?style=for-the-badge&logo=databricks&logoColor=white" />
-</p>
+💼 [LinkedIn](linkedin.com/in/anggoro-jati-pratikto-2285a232a)
 
 ---
 
-## ⭐ Interests
-- Networking (IP, Gateway, Netmask, Prefix)  
-- Routing  
-- Server Administration  
-- Cloudflare Services  
-- Reverse Proxy  
-- Self-hosting  
-- Backend Development  
+<div align="center">
 
----
+```
+=========================================================
 
-## 📫 Contact Me
-Jika ingin berdiskusi tentang jaringan, server, atau backend — jangan ragu untuk menghubungi saya!  
-📩 **anggorojatipratikto002@gmail.com**
+Visitor Counter
 
----
+```
 
-⭐ *Thanks for visiting my profile!*
+![](https://komarev.com/ghpvc/?username=anggoroo02&label=VISITORS)
+
+```
+=========================================================
+
+Thanks for visiting.
+
+```
+
+</div>
