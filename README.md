@@ -1,31 +1,12 @@
 <div align="center">
 
-# Anggoro Database
+*"If it runs, Don't touch it."*
 
-<img src="https://readme-typing-svg.demolab.com?font=MS+Gothic&weight=500&size=22&duration=2500&pause=900&color=4D8BFF&center=true&vCenter=true&width=700&lines=IT+Student;Network+%26+Server+Enthusiast;Backend+Developer;Linux+Enjoyer;Homelab+Administrator" />
-
-```
-=========================================================
-          Welcome to Anggoro Database Beta
-=========================================================
-```
-
-*"If it runs on Linux, I'll probably self-host it."*
-
----
-
-🟢 **STATUS : ONLINE**
-
-Hostname :: homelab
-
-Serving **Public Repositories**
-
-Running **Profile README Beta 0.2**
+<br>
 
 ![](https://komarev.com/ghpvc/?username=anggoroo02&style=flat-square)
 
-
-========================================================
+===============================
 
 <div align="center">
     <img src="https://rule34.xxx/counter/1.gif" style="border: 0" alt="1">
@@ -36,7 +17,7 @@ Running **Profile README Beta 0.2**
     <img src="https://rule34.xxx/counter/3.gif" style="border: 0" alt="3">
 </div>
 
-========================================================
+===============================
 
 # About
 
@@ -45,11 +26,8 @@ Name::Anggoro Jati
 Country::Indonesia
 Status::IT Student
 Interest::Networking
-Learning::Backend & Linux Server
+Learning::System Architechtures
 ```
-
----
-
 <a id="skills"></a>
 
 # Skills
@@ -68,7 +46,6 @@ Learning::Backend & Linux Server
 ![](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask)
 ![](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
 
----
 
 <a id="server"></a>
 
@@ -78,18 +55,17 @@ Learning::Backend & Linux Server
 OS::Ubuntu Server
 Reverse Proxy::Nginx
 Database::MariaDB
-DDNS::No-IP
 Tunnel::Cloudflare
 Web Server::Apache2
 ```
 
----
+
 
 # GitHub Statistics
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=anggoroo02&theme=tokyonight&show_icons=true"/>
+<!-- <img height="170" src="https://github-readme-stats.vercel.app/api?username=anggoroo02&theme=tokyonight&show_icons=true"/> -->
 
 <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=anggoroo02&theme=tokyonight"/>
 
@@ -97,29 +73,16 @@ Web Server::Apache2
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anggoroo02&layout=compact&theme=tokyonight"/>
+<!-- <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=anggoroo02&layout=compact&theme=tokyonight"/> -->
 
 </p>
 
----
+
 
 # Activity
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=anggoroo02&theme=tokyo-night"/>
 
----
-
-<a id="projects"></a>
-
-# Featured Projects
-
-- Product Catalog Explorer
-- Home Server
-- Networking Lab
-- Flask Backend
-- Linux Administration
-
----
 
 <a id="contact"></a>
 
@@ -129,24 +92,17 @@ Web Server::Apache2
 
 💼 [LinkedIn](linkedin.com/in/anggoro-jati-pratikto-2285a232a)
 
----
-
+<br>
 <div align="center">
 
-```
-=========================================================
 
-Visitor Counter
-
-```
 
 ![](https://komarev.com/ghpvc/?username=anggoroo02&label=VISITORS)
 
-```
-=========================================================
+
 
 Thanks for visiting.
 
-```
+
 
 </div>
