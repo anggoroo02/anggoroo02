@@ -59,7 +59,7 @@ Linux, servers, Docker, networking, reverse proxies, and self-hosting.
 
 ---
 
-# 🚀 Yomikoe
+# 🚀 [Yomikoe](https://github.com/anggoroo02/Yomikoe#yomikoe)
 
 ### Japanese Audio → Synchronized Subtitles
 
