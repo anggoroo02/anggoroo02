@@ -5,9 +5,6 @@
 <br>
 
 ![](https://komarev.com/ghpvc/?username=anggoroo02&style=flat-square)
-
-===============================
-
 <div align="center">
     <img src="https://rule34.xxx/counter/1.gif" style="border: 0" alt="1">
     <img src="https://rule34.xxx/counter/7.gif" style="border: 0" alt="7">
@@ -16,50 +13,249 @@
     <img src="https://rule34.xxx/counter/1.gif" style="border: 0" alt="1">
     <img src="https://rule34.xxx/counter/3.gif" style="border: 0" alt="3">
 </div>
+<br>
 
-===============================
+`IT STUDENT` · `INDONESIA` · `BACKEND` · `INFRASTRUCTURE` · `AI`
 
-# About
 
-```txt
-Name::Anggoro Jati
-Country::Indonesia
-Status::IT Student
-Interest::Networking
-Learning::System Architechtures
+an IT student who likes building things and figuring out how they actually work.
+
+mostly interested in **AI, backend, infrastructure, Linux, networking, and system design**. 
+
+(or whatever I need or just find interesting)
+</div><br>
+
+Usually it starts with:
+
+> **"How does this actually work?"**
+
+Then:
+
+> **"What happens if I change it?"**
+
+And that's usually where the rabbit hole starts.
+
+---
+
+## What I'm Into
+
+### 🤖 AI
+
+AI beyond just calling an API.
+
+Local inference, speech recognition, automation, and figuring out what happens underneath.
+
+### ⚙️ Backend
+
+The parts users don't see.
+
+APIs, services, databases, workers, queues, and everything behind the button.
+
+### 🖥️ Infrastructure
+
+Linux, servers, Docker, networking, reverse proxies, and self-hosting.
+
+> **"Why does this work on localhost?"**
+
+---
+
+# 🚀 Yomikoe
+
+### Japanese Audio → Synchronized Subtitles
+
+**Yomikoe** is my current flagship project.
+
+I wanted subtitles without paying for a service or uploading my media somewhere else.
+
+So I made one.
+
+```text
+Japanese Audio
+      ↓
+Speech Recognition
+      ↓
+Timestamps
+      ↓
+Subtitle
+      ↓
+.SRT
 ```
-<a id="skills"></a>
 
-# Skills
+What started as *"I just need subtitles"* turned into a project involving:
 
-### Networking
+* local AI inference
+* speech recognition
+* audio processing
+* CLI design
+* testing
+* architecture
+* open source
 
-![](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx)
-![](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache)
-![](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare)
-![](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb)
+The rabbit hole wasn't exactly small.
 
-### Backend
+### Why Local?
 
-![](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php)
-![](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask)
-![](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql)
-
-
-<a id="server"></a>
-
-# Homelab
-
-```txt
-OS::Ubuntu Server
-Reverse Proxy::Nginx
-Database::MariaDB
-Tunnel::Cloudflare
-Web Server::Apache2
+```text
+your audio
+    ↓
+your machine
+    ↓
+transcription
+    ↓
+subtitle
 ```
 
+No upload required.
 
+It also gives me an excuse to learn how local AI actually works.
+
+### What's Next?
+
+More transcription engines, better compute configuration, translation, diarization, more subtitle formats, GUI, and better documentation.
+
+Not everything will happen.
+
+The project is still growing.
+
+> **Berawal dari pengen subtitle JP. Sekarang sekalian jadi tempat belajar.**
+
+---
+
+# 🏠 Homelab
+
+A place to experiment with servers and infrastructure.
+
+```text
+Internet
+   ↓
+Cloudflare
+   ↓
+Nginx
+   ↓
+Web / API / Services
+   ↓
+Database
+```
+
+Nothing fancy.
+
+Just enough to occasionally ask:
+
+> **"Kenapa ini nggak konek?"**
+
+---
+
+# 🧠 How I Learn
+
+Mostly by doing.
+
+```text
+find
+  ↓
+read
+  ↓
+try
+  ↓
+break
+  ↓
+debug
+  ↓
+fix
+  ↓
+understand
+```
+
+I don't need every project to be perfect.
+
+Sometimes I'm just curious whether I can make something work.
+
+---
+
+# 🛠️ Toolbox
+
+**Build**
+`Python` · `SQL` · `Shell`
+
+**Backend & AI**
+`FastAPI` · `Pytest` · `Faster-Whisper`
+
+**Infrastructure**
+`Linux` · `Ubuntu Server` · `Docker` · `Nginx` · `Apache2` · `MariaDB` · `Cloudflare`
+
+**Other**
+`System Design` · `CLI` · `Testing` · `Open Source`
+
+Still learning most of these.
+
+---
+
+# 📂 GitHub
+
+I don't want this profile to be a collection of perfectly polished projects.
+
+Some are serious.
+Some are experiments.
+Some are old.
+Some are unfinished.
+
+That's okay.
+
+GitHub is also a record of things I've **tried, built, broken, and learned from**.
+
+Right now, **Yomikoe is the project I'm most interested in growing long-term.**
+
+---
+
+# 📡 Currently
+
+```text
+LEARNING       [ ALWAYS ]
+BUILDING       [ ACTIVE ]
+EXPERIMENTING  [ YES ]
+CURIOSITY      [ HIGH ]
+
+YOMIKOE        [ ACTIVE ]
+HOMELAB        [ ACTIVE ]
+
+NEXT PROJECT   [ ??? ]
+```
+
+I don't know what I'll build next.
+
+Maybe AI.
+Maybe backend.
+Maybe infrastructure.
+Maybe something completely unrelated.
+
+We'll see.
+
+For now:
+
+```text
+LEARN
+  ↓
+BUILD
+  ↓
+TEST
+  ↓
+BREAK
+  ↓
+FIX
+  ↓
+UNDERSTAND
+  ↓
+REPEAT
+```
+
+> **If it runs, try touching it.**
+
+btw thanks for stopping by.
+
+down here just for my personal tracker....
+
+# Activity
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=anggoroo02&theme=tokyo-night"/>
 
 # GitHub Statistics
 
@@ -77,32 +273,8 @@ Web Server::Apache2
 
 </p>
 
-
-
-# Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=anggoroo02&theme=tokyo-night"/>
-
-
-<a id="contact"></a>
-
-# Contact
-
-📷 [Instagram](instagram.com/uwohghhh.bu.boss.kisaki)
-
-💼 [LinkedIn](linkedin.com/in/anggoro-jati-pratikto-2285a232a)
-
-<br>
 <div align="center">
 
-
-
 ![](https://komarev.com/ghpvc/?username=anggoroo02&label=VISITORS)
-
-
-
-Thanks for visiting.
-
-
 
 </div>
